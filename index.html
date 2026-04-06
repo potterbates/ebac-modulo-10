@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="descricao">
+            <h1>Controle de Gastos</h1>
+            <p>Bem-vindo ao Controle de Gastos!</p>
+            <p>Aqui você pode acompanhar suas despesas e manter seu orçamento em dia.</p>
+        </div>
+        <div class="container">
+            <form id="form">
+                <div class="topo">
+                    <label for="categoria">Categoria:</label>
+                    <select name="categoria">
+                        <option>Alimentação</option>
+                        <option>Academia</option>
+                        <option>Lazer</option>
+                        <option>Outros</option>
+                    </select>
+
+                    <input type="number" name="valor" placeholder="Digite o valor do gasto...">
+
+                    <button type="submit">Adicionar Gasto</button>
+                </div>
+            </form>
+            <p id="Alimentação">Alimentação: R$ 0,00</p>
+            <p id="Academia">Academia: R$ 0,00</p>
+            <p id="Lazer">Lazer: R$ 0,00</p>
+            <p id="Outros">Outros: R$ 0,00</p>
+            <p id="total" class="Total">Total: R$ 0,00</p>
+        </div>
+    </main>
+    <script type="module" src="/JavaScript/app.js"></script>
+</body>
+
+</html>
