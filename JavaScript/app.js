@@ -1,8 +1,6 @@
 import { Categoria, listaGastosPorCategoria } from "./classes.js";
 import { valorNegativo, atualizarInterface } from "./utils.js";
 
-
-//POO
 const gastosPorCategoria = new listaGastosPorCategoria(
     new Categoria("Alimentação"),
     new Categoria("Academia"),
